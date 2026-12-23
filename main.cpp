@@ -31,14 +31,14 @@ int main()
 		float PlayerAttackPecent = (float)(rand() % 100 + 1) / 100.0f;
 		float MonsterAttackPecent = (float)(rand() % 100 + 1) / 100.0f;
 
-		//30 * 0.35 = 
+		//30 * 0.35 = s
 		//Tick
 		if (Type == 1)
 		{
 			MonsterHP -= (int)(PlayerAttack * PlayerPecent);
 			PlayerHP -= (int)(MonsterAttack * MonsterPecent);
 		}
-		if (Type == 2)
+		else if (Type == 2)
 		{
 			MonsterHP -= (int)(PlayerAttack * PlayerAttackPecent * PlayerPecent);
 			PlayerHP -= (int)(MonsterAttack * MonsterAttackPecent * MonsterPecent);
