@@ -61,7 +61,8 @@ int main()
 	cout << "Player HP는 " << PlayerHP << "입니다" << endl;
 	cout << "Monster HP는 " << MonsterHP << "입니다" << endl;
 
-
+	
+	PlayerHP > MonsterHP ? cout << "Player WIN!" << endl : cout << "Monster WIN!" << endl;
 
 
 	return 0;
